@@ -23,12 +23,12 @@
             </div>
             <div class="z-3 text-center">
                 <p class="py-6 mb-8 text-[clamp(1em,2dvw,2dvw)]">
-                    Ein Informatiker mit Interesse an:
+                    Ein Informatiker, aber auch
                     <span class="text-rotate">
                         <span class="justify-items-center px-2">
-                            <span>Artifical Intelligence</span>
-                            <span>Web Development</span>
-                            <span>Embedded Software</span>
+                            <span>Christ</span>
+                            <span>Ehemann</span>
+                            <span>Vater</span>
                         </span>
                     </span>
                 </p>
@@ -43,32 +43,85 @@
         <h2 class="text-3xl mt-32 mb-8">Projekte</h2>
         <div class="flex flex-col lg:flex-row gap-6 mb-24">
             <div class="flex-1">
-                <a href="https://github.com/simondwall/BibleRag">
-                    <img class="select-none shadow-md" draggable="false" src="img/bible-rag.webp"></img>
-                </a>
+                <img class="select-none shadow-md aspect-[1.59] object-cover" draggable="false"
+                    src="img/anagnosis.webp"></img>
             </div>
             <div class="flex-2">
-                <h3 class="text-2xl semi-bold mb-8">Bibelvers Suchmaschine</h3>
+                <h3 class="text-2xl semi-bold mb-8">Anagnosis</h3>
                 <p class="text-justify">
-                    Ein Werkzeug um Bibelverse zu suchen.
-                    Dazu habe ich mich an Retrieval Augmented Generation (RAG) orientiert.
-                    Für jeden Vers wird ein Embedding berechnet, diese werden in einer Datenbank gespeichert.
-                    Sucht man nun einen Vers wird die Anfrage in das gleiche Embeddingspace berechnet und die
-                    nächsten
-                    Vers-Embeddings werden an einen Reranker gegeben.
-                    Die besten Ergebnisse werden dem Nutzer angezeigt.
+                    Für mein persönliches Bibelstudium habe ich mir verschiedene Apps gebaut, die erste ist ein Programm
+                    um die Bibel zu lesen.
+                    Allerdings sind noch einige Features eingebaut mit denen ich den Text genauer untersuchen kann.
+                    Dafür können Strongs und Lemmata genutzt werden um Wortstudien zu betreiben, oder eine Interlinear
+                    Ansicht zusammen zustellen.
+                    Außerdem kann man mit RAG-insprierten Techniken den Bibeltext nach Versen durchsuchen.
                 </p>
             </div>
         </div>
 
         <div class="flex flex-col lg:flex-row-reverse gap-6 mb-24">
             <div class="flex-1">
+                <img class="select-none shadow-md aspect-[1.59] object-cover" draggable="false"
+                    src="img/skholia.webp"></img>
+            </div>
+            <div class="flex-2">
+                <h3 class="text-2xl semi-bold mb-8 lg:text-right">Skholia</h3>
+                <p class="text-justify">
+                    Die zweite der Apps für mein Bibelstudium ist ein Programm um Notizen mit Fokus auf die Bibel zu
+                    machen.
+                    Inspiriert von Programmen wie Notion und Obsidian können hier Blöcke mit verschiedenem Inhalt
+                    eingefügt werden.
+                    Insbesondere können der Bibeltext, Karten und Diagramme eingefügt und so wie es Sinn ergibt
+                    bearbeitet werden.
+                </p>
+            </div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-6 mb-24">
+            <div class="flex-1">
+                <img class="select-none shadow-md aspect-[1.59] object-cover" draggable="false"
+                    src="img/metagraphe.webp"></img>
+            </div>
+            <div class="flex-2">
+                <h3 class="text-2xl semi-bold mb-8">Metagraphe</h3>
+                <p class="text-justify">
+                    Die dritte der Apps löst das Problem, dass viele der Bücher die ich besitze nicht leicht am Computer
+                    genutzt werden können.
+                    Dazu mache ich Bilder von allen Seiten der Bücher, anschließend kann ich diese in die App
+                    importieren.
+                    Hier können die Bilder bearbeitet und digitalisiert werden, insbesondere wird der Text eingelesen,
+                    dazu wird MinerU genutzt.
+                    Damit mir die Arbeit soweit wie möglich abgenommen werden kann, kann die App durch KI mittels MCP
+                    kontrolliert werden.
+                </p>
+            </div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row-reverse gap-6 mb-24">
+            <div class="flex-1">
+                <img class="select-none shadow-md aspect-[1.59] object-cover" draggable="false"
+                    src="img/Arkheion.webp"></img>
+            </div>
+            <div class="flex-2">
+                <h3 class="text-2xl semi-bold mb-8 lg:text-right">Arkheion</h3>
+                <p class="text-justify">
+                    Diese vierte App für mein Bibelstudium wird genutzt um die Bücher welche ich digitalisiert habe zu
+                    lesen und erkunden.
+                    Hier sind besonders interessant die semantisch gestütze Suche, das vorlesen lassen durch KI und ein
+                    RAG Chat.
+                </p>
+            </div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-6 mb-24">
+            <div class="flex-1">
                 <a href="https://simondwall.github.io/VocabularyTrainer/">
-                    <img class="select-none shadow-md" draggable="false" src="img/vokabel-trainer.webp"></img>
+                    <img class="select-none shadow-md aspect-[1.59] object-cover" draggable="false"
+                        src="img/vokabel-trainer.webp"></img>
                 </a>
             </div>
             <div class="flex-2">
-                <h3 class="text-2xl semi-bold mb-8 lg:text-right">Lernkarten Software</h3>
+                <h3 class="text-2xl semi-bold mb-8">Vokabel Trainer</h3>
                 <p class="text-justify">
                     Für mein persönliches gelegentliches Vokabeln lernen habe ich mir eine Software geschrieben.
                     Die Vokabeln werden in einer SQLite Datenbank gespeichert, so dass sie lokal auf dem Gerät oder
@@ -79,19 +132,39 @@
             </div>
         </div>
 
-        <div class="flex flex-col lg:flex-row gap-6 mb-24">
+        <div class="flex flex-col lg:flex-row-reverse gap-6 mb-24">
             <div class="flex-1">
                 <a href="https://simondwall.github.io/bible_headings/">
-                    <img class="select-none shadow-md" draggable="false" src="img/bible-headings.webp"></img>
+                    <img class="select-none shadow-md aspect-[1.59] object-cover" draggable="false"
+                        src="img/bible-headings.webp"></img>
                 </a>
             </div>
             <div class="flex-2">
-                <h3 class="text-2xl semi-bold mb-8">Bibelabschnitt Lernhilfe</h3>
+                <h3 class="text-2xl semi-bold mb-8 lg:text-right">Bibelabschnitt Lernhilfe</h3>
                 <p class="text-justify">
                     Eine Lernhilfe um sich das Thema eines Abschnitts aus der Bibel besser einprägen zu können.
                     Es wird eine Überschrift angezeigt und man muss auswählen zu welchem Textabschnitt diese
                     Überschrift
                     gehört. Das Projekt wurde in Svelte umgesetzt.
+                </p>
+            </div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-6 mb-24">
+            <div class="flex-1">
+                <a href="https://simondwall.github.io/scripture_type/">
+                    <img class="select-none shadow-md aspect-[1.59] object-cover" draggable="false"
+                        src="img/scripturetype.webp"></img>
+                </a>
+            </div>
+            <div class="flex-2">
+                <h3 class="text-2xl semi-bold mb-8">Scripture Type</h3>
+                <p class="text-justify">
+                    Da ich mir zur Gewohnheit gemacht habe immer wieder mit mein Tippen zu trainieren, habe ich eine
+                    Webapp gebaut mit der ich dies tun kann.
+                    Stark inspiriert durch MonkeyType kann ich hier den Bibeltext abtippen. Außerdem habe ich einen
+                    Storymode eingefügt, in dem aufgezeichnet wird welche Verse ich schon abgetippt habe um einmal die
+                    ganze Bibel abzutippen.
                 </p>
             </div>
         </div>
@@ -459,8 +532,8 @@
                                     <div>
                                         <h4 class="text-xs font-semibold">OpenCode</h4>
                                         <p>
-                                            Gerade durch das großzügige kostenlose Nutzungslimit nutze ich diesen Client
-                                            gerne um Prototypen schnell zu erstellen.
+                                            Gerade durch das günstige Abomodell und die Möglichkeit, andere
+                                            Modellanbieter zu nutzen, verwende ich diesen Client gerne.
                                         </p>
                                     </div>
                                 </li>
